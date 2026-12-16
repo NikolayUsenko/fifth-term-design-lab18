@@ -757,3 +757,66 @@
     animation: none !important;
     transition: none !important;
 }
+
+/* Плавное появление секций */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section {
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.card {
+    animation: fadeInUp 0.5s ease-out;
+}
+
+/* Hover для карточек */
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Hover для кнопок */
+
+.button:hover:not(:disabled) {
+    transform: translateY(-2px);
+}
+
+/* Вращение декоративных элементов */
+
+.hero__orbit {
+    animation: orbit 15s linear infinite;
+}
+
+@keyframes orbit {
+    from {
+        transform: rotate(-25deg);
+    }
+
+    to {
+        transform: rotate(335deg);
+    }
+}
+
+/* Отключение анимации по настройкам пользователя */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
