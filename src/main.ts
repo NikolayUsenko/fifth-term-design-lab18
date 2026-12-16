@@ -193,15 +193,6 @@ function renderHome(): string {
         <div class="hero__planet hero__planet--one"></div>
         <div class="hero__planet hero__planet--two"></div>
         <div class="hero__orbit"></div>
-
-        ${featured[0]
-            ? `<img
-                class="hero__character"
-                src="${escapeHtml(featured[0].image)}"
-                alt=""
-              >`
-            : ''
-        }
       </div>
     </section>
 
